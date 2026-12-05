@@ -3522,7 +3522,7 @@
     "id": 191,
     "order_no": "EM-1063",
     "place_date": "2026-11-14",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "BHURA BHAI",
     "client_name": "INDOTEK CERAMIC",
@@ -3539,7 +3539,7 @@
     "remark": "",
     "dispatch_date": "2026-12-05",
     "created_at": "2026-11-14 05:47:42",
-    "updated_at": "2026-12-05 06:44:58"
+    "updated_at": "2026-12-05 06:57:32"
   },
   {
     "id": 194,
