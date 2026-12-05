@@ -3775,7 +3775,7 @@
     "id": 204,
     "order_no": "EM-1067",
     "place_date": "2026-11-17",
-    "status": "NOT READY",
+    "status": "READY",
     "party_type": "PROJECT",
     "manage_by": "POOJA BAREJIYA",
     "client_name": "ANKIT MONGA",
@@ -3792,7 +3792,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-11-17 11:16:57",
-    "updated_at": "2026-11-17 11:16:57"
+    "updated_at": "2026-12-05 06:33:41"
   },
   {
     "id": 205,
