@@ -100,25 +100,29 @@ rescue => e
   warn "==> [SYNC] Failed to push orders to GitHub: #{e.message}"
 end
 
+SYNC_MUTEX = Mutex.new
+
 def sync_orders_to_json_and_github
   Thread.new do
-    begin
-      sleep 0.1
-      db = SQLite3::Database.new(DB_PATH)
-      db.results_as_hash = true
-      rows = db.execute('SELECT * FROM orders ORDER BY id ASC')
-      db.close
+    SYNC_MUTEX.synchronize do
+      begin
+        sleep 0.1
+        db = SQLite3::Database.new(DB_PATH)
+        db.results_as_hash = true
+        rows = db.execute('SELECT * FROM orders ORDER BY id ASC')
+        db.close
 
-      json_file = File.join(__dir__, 'orders.json')
-      json_data = JSON.pretty_generate(rows)
-      File.write(json_file, json_data)
+        json_file = File.join(__dir__, 'orders.json')
+        json_data = JSON.pretty_generate(rows)
+        File.write(json_file, json_data)
 
-      token = GITHUB_TOKEN || ENV['GITHUB_TOKEN']
-      if token && !token.strip.empty?
-        push_orders_json_to_github(json_data, token)
+        token = GITHUB_TOKEN || ENV['GITHUB_TOKEN']
+        if token && !token.strip.empty?
+          push_orders_json_to_github(json_data, token)
+        end
+      rescue => e
+        warn "==> [SYNC] Background sync warning: #{e.message}"
       end
-    rescue => e
-      warn "==> [SYNC] Background sync warning: #{e.message}"
     end
   end
 end
@@ -150,15 +154,17 @@ def ensure_database_initialized!
     warn "==> [BOOT] Migration notice: #{e.message}"
   end
 
-  # Always check and merge latest records from GitHub data-backup branch
-  puts "==> [BOOT] Checking for latest cloud backup on GitHub (#{GITHUB_BRANCH})..."
-  records = fetch_github_orders_json
-
-  # If GitHub is unavailable or empty, fall back to local orders.json only if DB is empty
+  # Only restore from cloud/local backup when the database is empty so restarts
+  # never overwrite newer local/persistent edits or resurrect deleted/dispatched orders.
   row_count = db.get_first_value("SELECT COUNT(*) FROM orders").to_i
-  if (!records || !records.is_a?(Array) || records.empty?)
-    if row_count.zero?
-      puts "==> [BOOT] Database is empty and GitHub unavailable. Loading from local orders.json..."
+  records = nil
+  if row_count.zero?
+    puts "==> [BOOT] Database is empty. Checking GitHub cloud backup (#{GITHUB_BRANCH})..."
+    records = fetch_github_orders_json
+    if records.is_a?(Array) && !records.empty?
+      puts "==> [BOOT] Found #{records.size} orders in GitHub cloud backup! Restoring into database..."
+    else
+      puts "==> [BOOT] GitHub unavailable or empty. Loading from local orders.json..."
       json_file = File.join(__dir__, 'orders.json')
       if File.file?(json_file)
         begin
@@ -167,11 +173,9 @@ def ensure_database_initialized!
           warn "==> [BOOT] Could not parse local orders.json: #{e.message}"
         end
       end
-    else
-      puts "==> [BOOT] GitHub unavailable; retaining #{row_count} existing database orders."
     end
   else
-    puts "==> [BOOT] Found #{records.size} orders in GitHub cloud backup! Merging into database..."
+    puts "==> [BOOT] Retaining #{row_count} existing database orders."
   end
 
   if records.is_a?(Array) && !records.empty?
