@@ -4281,7 +4281,7 @@
     "id": 226,
     "order_no": "EM-1073",
     "place_date": "2026-11-23",
-    "status": "NOT READY",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "ANJALI",
     "client_name": "ZAMZAM TILES",
@@ -4298,7 +4298,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-11-23 06:13:42",
-    "updated_at": "2026-11-23 06:13:42"
+    "updated_at": "2026-12-05 06:06:09"
   },
   {
     "id": 227,
