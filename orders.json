@@ -2556,7 +2556,7 @@
     "id": 146,
     "order_no": "EM-1045",
     "place_date": "2026-10-13",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "POOJA BAREJIYA",
     "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
@@ -2571,15 +2571,15 @@
     "box_weight": 26.5,
     "total_weight": 48018.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-11-16 04:19:53"
+    "updated_at": "2026-12-05 06:32:52"
   },
   {
     "id": 147,
     "order_no": "EM-1045",
     "place_date": "2026-10-13",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "POOJA BAREJIYA",
     "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
@@ -2594,15 +2594,15 @@
     "box_weight": 26.5,
     "total_weight": 21412.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-11-16 04:19:57"
+    "updated_at": "2026-12-05 06:32:52"
   },
   {
     "id": 149,
     "order_no": "EM-1045",
     "place_date": "2026-10-13",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "POOJA BAREJIYA",
     "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
@@ -2617,15 +2617,15 @@
     "box_weight": 26.5,
     "total_weight": 1696.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-11-04 07:57:16"
+    "updated_at": "2026-12-05 06:32:52"
   },
   {
     "id": 150,
     "order_no": "EM-1045",
     "place_date": "2026-10-13",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "POOJA BAREJIYA",
     "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
@@ -2640,9 +2640,9 @@
     "box_weight": 26.5,
     "total_weight": 3577.5,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-11-04 07:57:16"
+    "updated_at": "2026-12-05 06:32:52"
   },
   {
     "id": 151,
@@ -2717,7 +2717,7 @@
     "id": 154,
     "order_no": "EM-1045",
     "place_date": "2026-10-13",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "POOJA BAREJIYA",
     "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
@@ -2732,9 +2732,9 @@
     "box_weight": 26.5,
     "total_weight": 3445.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-10-14 11:20:02",
-    "updated_at": "2026-11-04 07:57:16"
+    "updated_at": "2026-12-05 06:32:52"
   },
   {
     "id": 155,
