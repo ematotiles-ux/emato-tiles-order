@@ -2993,7 +2993,7 @@
     "id": 167,
     "order_no": "EM-1054",
     "place_date": "2026-11-05",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -3008,15 +3008,15 @@
     "box_weight": 26.8,
     "total_weight": 13400.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-11-05 08:08:16",
-    "updated_at": "2026-12-05 06:49:36"
+    "updated_at": "2026-12-05 06:49:46"
   },
   {
     "id": 168,
     "order_no": "EM-1054",
     "place_date": "2026-11-05",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -3031,15 +3031,15 @@
     "box_weight": 26.8,
     "total_weight": 12060.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-11-05 08:08:16",
-    "updated_at": "2026-12-05 06:49:38"
+    "updated_at": "2026-12-05 06:49:46"
   },
   {
     "id": 169,
     "order_no": "EM-1054",
     "place_date": "2026-11-05",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -3054,15 +3054,15 @@
     "box_weight": 26.8,
     "total_weight": 10720.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-11-05 08:08:16",
-    "updated_at": "2026-12-05 06:49:40"
+    "updated_at": "2026-12-05 06:49:46"
   },
   {
     "id": 170,
     "order_no": "EM-1054",
     "place_date": "2026-11-05",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -3077,9 +3077,9 @@
     "box_weight": 26.8,
     "total_weight": 2680.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-05",
     "created_at": "2026-11-05 08:08:16",
-    "updated_at": "2026-12-05 06:49:43"
+    "updated_at": "2026-12-05 06:49:46"
   },
   {
     "id": 171,
