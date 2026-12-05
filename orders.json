@@ -2993,7 +2993,7 @@
     "id": 167,
     "order_no": "EM-1054",
     "place_date": "2026-11-05",
-    "status": "NOT READY",
+    "status": "READY",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -3010,7 +3010,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-11-05 08:08:16",
-    "updated_at": "2026-11-05 08:08:16"
+    "updated_at": "2026-12-05 06:49:36"
   },
   {
     "id": 168,
