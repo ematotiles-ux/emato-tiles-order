@@ -5357,5 +5357,28 @@
     "dispatch_date": "",
     "created_at": "2026-12-08 04:59:16",
     "updated_at": "2026-12-08 04:59:16"
+  },
+  {
+    "id": 280,
+    "order_no": "EM-1085",
+    "place_date": "2026-12-08",
+    "status": "NOT READY",
+    "party_type": "DEALER",
+    "manage_by": "MOHIT BHAI",
+    "client_name": "INDOTEK CERAMIC",
+    "city": "PONDICHERRY",
+    "state": "PUDUCHERRY",
+    "factory_name": "ASTICA",
+    "size": "2X4",
+    "product": "CARVING",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 1150,
+    "box_weight": 26.5,
+    "total_weight": 30475.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-08 12:23:35",
+    "updated_at": "2026-12-08 12:23:35"
   }
 ]
