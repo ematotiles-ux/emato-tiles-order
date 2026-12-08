@@ -1084,7 +1084,7 @@
     "id": 74,
     "order_no": "EM-1020",
     "place_date": "2026-09-22",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "ATUL BHAI",
     "client_name": "INDOTEK CERAMIC",
@@ -1099,15 +1099,15 @@
     "box_weight": 26.5,
     "total_weight": 8480.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-08",
     "created_at": "2026-09-25 06:11:16",
-    "updated_at": "2026-10-28 08:27:45"
+    "updated_at": "2026-12-08 04:16:36"
   },
   {
     "id": 75,
     "order_no": "EM-1020",
     "place_date": "2026-09-22",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "ATUL BHAI",
     "client_name": "INDOTEK CERAMIC",
@@ -1122,15 +1122,15 @@
     "box_weight": 26.5,
     "total_weight": 7950.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-08",
     "created_at": "2026-09-25 06:11:16",
-    "updated_at": "2026-10-21 04:54:45"
+    "updated_at": "2026-12-08 04:16:36"
   },
   {
     "id": 76,
     "order_no": "EM-1020",
     "place_date": "2026-09-22",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "ATUL BHAI",
     "client_name": "INDOTEK CERAMIC",
@@ -1145,15 +1145,15 @@
     "box_weight": 26.5,
     "total_weight": 9010.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-08",
     "created_at": "2026-09-25 06:11:16",
-    "updated_at": "2026-10-28 08:27:47"
+    "updated_at": "2026-12-08 04:16:36"
   },
   {
     "id": 77,
     "order_no": "EM-1020",
     "place_date": "2026-09-22",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "ATUL BHAI",
     "client_name": "INDOTEK CERAMIC",
@@ -1168,9 +1168,9 @@
     "box_weight": 26.5,
     "total_weight": 2385.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-08",
     "created_at": "2026-09-25 06:11:16",
-    "updated_at": "2026-10-21 04:54:48"
+    "updated_at": "2026-12-08 04:16:36"
   },
   {
     "id": 78,
