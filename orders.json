@@ -4810,7 +4810,7 @@
     "id": 255,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "NOT READY",
+    "status": "READY",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4827,7 +4827,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-05 08:35:08"
+    "updated_at": "2026-12-08 04:32:57"
   },
   {
     "id": 256,
