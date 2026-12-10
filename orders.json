@@ -5195,7 +5195,7 @@
     "remark": "",
     "dispatch_date": "2026-12-10",
     "created_at": "2026-12-07 06:28:49",
-    "updated_at": "2026-12-10 04:01:44"
+    "updated_at": "2026-12-10 04:01:53"
   },
   {
     "id": 273,
@@ -5213,12 +5213,12 @@
     "finish_optional": "",
     "grade": "PRM",
     "box_qty": 1400,
-    "box_weight": 17.0,
-    "total_weight": 23800.0,
+    "box_weight": 17.5,
+    "total_weight": 24500.0,
     "remark": "",
     "dispatch_date": "2026-12-10",
     "created_at": "2026-12-07 06:28:49",
-    "updated_at": "2026-12-10 04:01:44"
+    "updated_at": "2026-12-10 04:01:53"
   },
   {
     "id": 274,
