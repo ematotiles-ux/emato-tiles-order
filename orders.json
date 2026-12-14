@@ -4304,7 +4304,7 @@
     "id": 228,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4321,13 +4321,13 @@
     "remark": "",
     "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:59"
+    "updated_at": "2026-12-14 04:19:06"
   },
   {
     "id": 229,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4344,13 +4344,13 @@
     "remark": "",
     "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:59"
+    "updated_at": "2026-12-14 04:19:06"
   },
   {
     "id": 230,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4367,13 +4367,13 @@
     "remark": "",
     "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:59"
+    "updated_at": "2026-12-14 04:19:06"
   },
   {
     "id": 231,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4390,13 +4390,13 @@
     "remark": "",
     "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:59"
+    "updated_at": "2026-12-14 04:19:06"
   },
   {
     "id": 232,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4413,7 +4413,7 @@
     "remark": "",
     "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:59"
+    "updated_at": "2026-12-14 04:19:06"
   },
   {
     "id": 233,
