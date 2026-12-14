@@ -4304,7 +4304,7 @@
     "id": 228,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4319,15 +4319,15 @@
     "box_weight": 26.8,
     "total_weight": 804.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:52"
+    "updated_at": "2026-12-14 04:18:59"
   },
   {
     "id": 229,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4342,15 +4342,15 @@
     "box_weight": 26.8,
     "total_weight": 4020.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:53"
+    "updated_at": "2026-12-14 04:18:59"
   },
   {
     "id": 230,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4365,15 +4365,15 @@
     "box_weight": 26.8,
     "total_weight": 21976.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:55"
+    "updated_at": "2026-12-14 04:18:59"
   },
   {
     "id": 231,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4388,15 +4388,15 @@
     "box_weight": 26.8,
     "total_weight": 8040.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-12-14 04:18:57"
+    "updated_at": "2026-12-14 04:18:59"
   },
   {
     "id": 232,
     "order_no": "EM-1074",
     "place_date": "2026-11-24",
-    "status": "NOT READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "CHINTAN BHAI",
     "client_name": "JAISWAL TILES",
@@ -4411,9 +4411,9 @@
     "box_weight": 26.3,
     "total_weight": 1315.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-14",
     "created_at": "2026-11-24 05:13:06",
-    "updated_at": "2026-11-24 05:13:06"
+    "updated_at": "2026-12-14 04:18:59"
   },
   {
     "id": 233,
