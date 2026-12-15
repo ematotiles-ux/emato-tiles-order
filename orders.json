@@ -5241,7 +5241,7 @@
     "remark": "",
     "dispatch_date": "2026-12-22",
     "created_at": "2026-12-08 04:59:16",
-    "updated_at": "2026-12-14 04:36:41"
+    "updated_at": "2026-12-15 04:53:44"
   },
   {
     "id": 275,
@@ -5264,7 +5264,7 @@
     "remark": "",
     "dispatch_date": "2026-12-22",
     "created_at": "2026-12-08 04:59:16",
-    "updated_at": "2026-12-14 04:36:45"
+    "updated_at": "2026-12-15 04:53:44"
   },
   {
     "id": 276,
@@ -5287,7 +5287,7 @@
     "remark": "",
     "dispatch_date": "2026-12-22",
     "created_at": "2026-12-08 04:59:16",
-    "updated_at": "2026-12-14 04:36:55"
+    "updated_at": "2026-12-15 04:53:44"
   },
   {
     "id": 277,
@@ -5310,7 +5310,7 @@
     "remark": "",
     "dispatch_date": "2026-12-22",
     "created_at": "2026-12-08 04:59:16",
-    "updated_at": "2026-12-14 04:37:01"
+    "updated_at": "2026-12-15 04:53:44"
   },
   {
     "id": 278,
@@ -5333,7 +5333,7 @@
     "remark": "",
     "dispatch_date": "2026-12-22",
     "created_at": "2026-12-08 04:59:16",
-    "updated_at": "2026-12-14 04:37:05"
+    "updated_at": "2026-12-15 04:53:44"
   },
   {
     "id": 279,
@@ -5356,7 +5356,7 @@
     "remark": "",
     "dispatch_date": "2026-12-22",
     "created_at": "2026-12-08 04:59:16",
-    "updated_at": "2026-12-14 04:37:10"
+    "updated_at": "2026-12-15 04:53:44"
   },
   {
     "id": 280,
@@ -5449,5 +5449,28 @@
     "dispatch_date": "",
     "created_at": "2026-12-11 05:43:23",
     "updated_at": "2026-12-11 05:43:23"
+  },
+  {
+    "id": 284,
+    "order_no": "EM-1084",
+    "place_date": "2026-12-08",
+    "status": "NOT READY",
+    "party_type": "PROJECT",
+    "manage_by": "TWINKLE",
+    "client_name": "NK BUILDERS",
+    "city": "MH , PUNE",
+    "state": "MAHARASHTRA",
+    "factory_name": "SORISO",
+    "size": "200X1200",
+    "product": "MATT",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 330,
+    "box_weight": 24.0,
+    "total_weight": 7920.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-15 04:53:44",
+    "updated_at": "2026-12-15 04:53:44"
   }
 ]
