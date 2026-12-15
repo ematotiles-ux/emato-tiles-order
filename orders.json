@@ -4419,7 +4419,7 @@
     "id": 233,
     "order_no": "EM-1056",
     "place_date": "2026-11-05",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEPO ORDER",
     "manage_by": "EMATO TILES",
     "client_name": "DEOP, OD",
@@ -4434,9 +4434,9 @@
     "box_weight": 825.0,
     "total_weight": 1650.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-15",
     "created_at": "2026-11-24 10:51:22",
-    "updated_at": "2026-12-15 06:17:46"
+    "updated_at": "2026-12-15 06:59:55"
   },
   {
     "id": 234,
