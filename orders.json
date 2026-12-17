@@ -5977,7 +5977,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 307,
@@ -6000,7 +6000,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 308,
@@ -6023,7 +6023,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 309,
@@ -6046,7 +6046,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 310,
@@ -6069,7 +6069,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 311,
@@ -6092,7 +6092,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 312,
@@ -6115,7 +6115,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 313,
@@ -6138,7 +6138,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 314,
@@ -6150,7 +6150,7 @@
     "client_name": "A.B. ENTERPRISE",
     "city": "DURGAPUR WESTBENGAL",
     "state": "WEST BENGAL",
-    "factory_name": "SUNCORE",
+    "factory_name": "SENTOSA",
     "size": "2X2",
     "product": "DC",
     "finish_optional": "",
@@ -6161,7 +6161,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 315,
@@ -6184,7 +6184,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:21"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 316,
@@ -6207,7 +6207,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:24"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 317,
@@ -6230,7 +6230,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:35"
+    "updated_at": "2026-12-17 09:06:30"
   },
   {
     "id": 318,
@@ -6253,6 +6253,6 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:03"
+    "updated_at": "2026-12-17 09:06:30"
   }
 ]
