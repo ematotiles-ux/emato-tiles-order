@@ -6213,7 +6213,7 @@
     "id": 317,
     "order_no": "EM-1091",
     "place_date": "2026-12-17",
-    "status": "READY",
+    "status": "NOT READY",
     "party_type": "PROJECT",
     "manage_by": "NISARG",
     "client_name": "A.B. ENTERPRISE",
@@ -6230,7 +6230,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-17 05:16:03",
-    "updated_at": "2026-12-17 05:16:31"
+    "updated_at": "2026-12-17 05:16:35"
   },
   {
     "id": 318,
