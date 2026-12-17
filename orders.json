@@ -5707,7 +5707,7 @@
     "id": 295,
     "order_no": "EM-1089",
     "place_date": "2026-12-16",
-    "status": "NOT READY",
+    "status": "READY",
     "party_type": "PROJECT",
     "manage_by": "ANKIT BHAI",
     "client_name": "THAKRAR JI",
@@ -5724,7 +5724,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-16 07:31:27",
-    "updated_at": "2026-12-16 07:31:27"
+    "updated_at": "2026-12-17 06:56:11"
   },
   {
     "id": 296,
