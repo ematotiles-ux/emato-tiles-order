@@ -5563,7 +5563,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-15 08:49:27",
-    "updated_at": "2026-12-17 04:39:21"
+    "updated_at": "2026-12-17 04:41:41"
   },
   {
     "id": 289,
@@ -5586,7 +5586,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-15 08:49:27",
-    "updated_at": "2026-12-17 04:39:21"
+    "updated_at": "2026-12-17 04:41:41"
   },
   {
     "id": 290,
@@ -5909,5 +5909,51 @@
     "dispatch_date": "",
     "created_at": "2026-12-16 10:32:28",
     "updated_at": "2026-12-16 10:32:28"
+  },
+  {
+    "id": 304,
+    "order_no": "EM-1088",
+    "place_date": "2026-12-15",
+    "status": "NOT READY",
+    "party_type": "DEPO ORDER",
+    "manage_by": "EMATO TILES",
+    "client_name": "DEOP, OD",
+    "city": "CUTTACK,ODISHA",
+    "state": "ODISHA",
+    "factory_name": "VEGANTO",
+    "size": "12X18",
+    "product": "WALL TILES",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 1390,
+    "box_weight": 10.5,
+    "total_weight": 14595.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-17 04:41:41",
+    "updated_at": "2026-12-17 04:41:41"
+  },
+  {
+    "id": 305,
+    "order_no": "EM-1088",
+    "place_date": "2026-12-15",
+    "status": "NOT READY",
+    "party_type": "DEPO ORDER",
+    "manage_by": "EMATO TILES",
+    "client_name": "DEOP, OD",
+    "city": "CUTTACK,ODISHA",
+    "state": "ODISHA",
+    "factory_name": "ISCON",
+    "size": "12X18",
+    "product": "WALL TILES",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 1840,
+    "box_weight": 9.9,
+    "total_weight": 18216.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-17 04:41:41",
+    "updated_at": "2026-12-17 04:41:41"
   }
 ]
