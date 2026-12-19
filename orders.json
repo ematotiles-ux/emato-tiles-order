@@ -6530,5 +6530,28 @@
     "dispatch_date": "",
     "created_at": "2026-12-19 05:16:52",
     "updated_at": "2026-12-19 05:16:52"
+  },
+  {
+    "id": 331,
+    "order_no": "EM-1095",
+    "place_date": "2026-12-19",
+    "status": "NOT READY",
+    "party_type": "DEALER",
+    "manage_by": "ANJALI",
+    "client_name": "ZAM ZAM TILES",
+    "city": "MANGROL , GJ",
+    "state": "GUJARAT",
+    "factory_name": "LIBERTA",
+    "size": "2X4",
+    "product": "GLOSSY",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 125,
+    "box_weight": 26.8,
+    "total_weight": 3350.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-19 05:23:20",
+    "updated_at": "2026-12-19 05:23:20"
   }
 ]
