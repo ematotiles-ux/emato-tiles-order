@@ -6352,7 +6352,7 @@
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
     "status": "READY",
-    "party_type": "DEALER",
+    "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
     "city": "BARMER , RAJASTHAN",
@@ -6368,14 +6368,14 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-19 05:27:34"
+    "updated_at": "2026-12-19 12:43:33"
   },
   {
     "id": 328,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
     "status": "READY",
-    "party_type": "DEALER",
+    "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
     "city": "BARMER , RAJASTHAN",
@@ -6391,14 +6391,14 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-19 05:27:34"
+    "updated_at": "2026-12-19 12:43:33"
   },
   {
     "id": 329,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
     "status": "READY",
-    "party_type": "DEALER",
+    "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
     "city": "BARMER , RAJASTHAN",
@@ -6414,14 +6414,14 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-19 05:27:34"
+    "updated_at": "2026-12-19 12:43:33"
   },
   {
     "id": 330,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
     "status": "READY",
-    "party_type": "DEALER",
+    "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
     "city": "BARMER , RAJASTHAN",
@@ -6437,7 +6437,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-19 05:27:34"
+    "updated_at": "2026-12-19 12:43:33"
   },
   {
     "id": 332,
