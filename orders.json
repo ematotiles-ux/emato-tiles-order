@@ -6615,13 +6615,13 @@
     "product": "GLOSSY",
     "finish_optional": "",
     "grade": "PRM",
-    "box_qty": 550,
+    "box_qty": 500,
     "box_weight": 26.8,
-    "total_weight": 14740.0,
+    "total_weight": 13400.0,
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 09:37:44",
-    "updated_at": "2026-12-21 06:36:58"
+    "updated_at": "2026-12-21 07:26:11"
   },
   {
     "id": 341,
@@ -6638,13 +6638,13 @@
     "product": "GOLD",
     "finish_optional": "",
     "grade": "PRM",
-    "box_qty": 250,
+    "box_qty": 100,
     "box_weight": 26.8,
-    "total_weight": 6700.0,
+    "total_weight": 2680.0,
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 09:37:44",
-    "updated_at": "2026-12-21 06:36:58"
+    "updated_at": "2026-12-21 07:26:11"
   },
   {
     "id": 342,
@@ -6661,13 +6661,13 @@
     "product": "INKY",
     "finish_optional": "",
     "grade": "PRM",
-    "box_qty": 250,
+    "box_qty": 200,
     "box_weight": 26.8,
-    "total_weight": 6700.0,
+    "total_weight": 5360.0,
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 09:37:44",
-    "updated_at": "2026-12-21 06:36:58"
+    "updated_at": "2026-12-21 07:26:11"
   },
   {
     "id": 343,
@@ -6713,6 +6713,6 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-21 06:36:58",
-    "updated_at": "2026-12-21 06:36:58"
+    "updated_at": "2026-12-21 07:26:11"
   }
 ]
