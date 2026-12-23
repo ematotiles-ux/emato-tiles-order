@@ -4896,7 +4896,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:47:37",
-    "updated_at": "2026-12-22 08:22:01"
+    "updated_at": "2026-12-23 11:32:36"
   },
   {
     "id": 263,
@@ -4919,7 +4919,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:47:37",
-    "updated_at": "2026-12-17 04:35:46"
+    "updated_at": "2026-12-23 11:32:36"
   },
   {
     "id": 264,
@@ -4942,7 +4942,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:47:37",
-    "updated_at": "2026-12-17 04:35:51"
+    "updated_at": "2026-12-23 11:32:36"
   },
   {
     "id": 265,
@@ -4965,7 +4965,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:47:37",
-    "updated_at": "2026-12-17 06:53:31"
+    "updated_at": "2026-12-23 11:32:36"
   },
   {
     "id": 266,
@@ -4988,7 +4988,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:47:37",
-    "updated_at": "2026-12-22 08:21:20"
+    "updated_at": "2026-12-23 11:32:36"
   },
   {
     "id": 267,
@@ -5005,13 +5005,13 @@
     "product": "MATT",
     "finish_optional": "",
     "grade": "PRM",
-    "box_qty": 35,
+    "box_qty": 88,
     "box_weight": 26.5,
-    "total_weight": 927.5,
+    "total_weight": 2332.0,
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:47:37",
-    "updated_at": "2026-12-17 04:36:06"
+    "updated_at": "2026-12-23 11:32:36"
   },
   {
     "id": 268,
