@@ -6443,7 +6443,7 @@
     "id": 332,
     "order_no": "EM-1096",
     "place_date": "2026-12-19",
-    "status": "NOT READY",
+    "status": "READY",
     "party_type": "DEALER",
     "manage_by": "ANJALI",
     "client_name": "ZAMZAM TILES",
@@ -6460,7 +6460,7 @@
     "remark": "",
     "dispatch_date": "",
     "created_at": "2026-12-19 05:28:35",
-    "updated_at": "2026-12-21 06:21:56"
+    "updated_at": "2026-12-23 04:39:58"
   },
   {
     "id": 333,
