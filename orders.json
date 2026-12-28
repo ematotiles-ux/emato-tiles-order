@@ -5270,7 +5270,7 @@
     "id": 282,
     "order_no": "EM-1086",
     "place_date": "2026-12-09",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "PROJECT",
     "manage_by": "HARSHIT",
     "client_name": "DODDA'S FUNCATION HALL",
@@ -5287,7 +5287,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-09 11:37:45",
-    "updated_at": "2026-12-28 04:22:51"
+    "updated_at": "2026-12-28 11:41:00"
   },
   {
     "id": 283,
