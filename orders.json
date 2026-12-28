@@ -6305,7 +6305,7 @@
     "id": 327,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
@@ -6322,13 +6322,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-25 04:33:13"
+    "updated_at": "2026-12-28 11:41:03"
   },
   {
     "id": 328,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
@@ -6345,13 +6345,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-25 04:33:13"
+    "updated_at": "2026-12-28 11:41:03"
   },
   {
     "id": 329,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
@@ -6368,13 +6368,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-25 04:33:13"
+    "updated_at": "2026-12-28 11:41:03"
   },
   {
     "id": 330,
     "order_no": "EM-1095",
     "place_date": "2026-12-19",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "PROJECT",
     "manage_by": "CHINTAN BHAI",
     "client_name": "SHREE SATI JASNATH COMPANY",
@@ -6391,7 +6391,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-19 05:16:52",
-    "updated_at": "2026-12-25 04:33:13"
+    "updated_at": "2026-12-28 11:41:03"
   },
   {
     "id": 332,
