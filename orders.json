@@ -4005,7 +4005,7 @@
     "id": 218,
     "order_no": "EM-1071",
     "place_date": "2026-11-20",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "ANKIT BHAI",
     "client_name": "GEETANJALI OLYMPIA (PRASAD SIR)",
@@ -4022,13 +4022,13 @@
     "remark": "",
     "dispatch_date": "0020-11-29",
     "created_at": "2026-11-20 04:13:33",
-    "updated_at": "2026-12-05 09:09:19"
+    "updated_at": "2026-12-28 11:28:10"
   },
   {
     "id": 219,
     "order_no": "EM-1071",
     "place_date": "2026-11-20",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "ANKIT BHAI",
     "client_name": "GEETANJALI OLYMPIA (PRASAD SIR)",
@@ -4045,13 +4045,13 @@
     "remark": "",
     "dispatch_date": "0020-11-29",
     "created_at": "2026-11-20 04:13:33",
-    "updated_at": "2026-12-05 09:09:19"
+    "updated_at": "2026-12-28 11:28:10"
   },
   {
     "id": 220,
     "order_no": "EM-1071",
     "place_date": "2026-11-20",
-    "status": "BILLED DONE",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "ANKIT BHAI",
     "client_name": "GEETANJALI OLYMPIA (PRASAD SIR)",
@@ -4068,7 +4068,7 @@
     "remark": "",
     "dispatch_date": "0002-11-29",
     "created_at": "2026-11-20 04:13:33",
-    "updated_at": "2026-12-08 06:21:51"
+    "updated_at": "2026-12-28 11:28:10"
   },
   {
     "id": 222,
