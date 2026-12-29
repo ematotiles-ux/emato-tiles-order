@@ -6397,7 +6397,7 @@
     "id": 332,
     "order_no": "EM-1096",
     "place_date": "2026-12-19",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "ANJALI",
     "client_name": "ZAMZAM TILES",
@@ -6412,9 +6412,9 @@
     "box_weight": 26.8,
     "total_weight": 3350.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2026-12-29",
     "created_at": "2026-12-19 05:28:35",
-    "updated_at": "2026-12-23 04:39:58"
+    "updated_at": "2026-12-29 10:35:27"
   },
   {
     "id": 333,
