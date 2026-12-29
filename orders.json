@@ -5615,7 +5615,7 @@
     "id": 297,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "NOT READY",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5632,13 +5632,13 @@
     "remark": "",
     "dispatch_date": "2027-01-06",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-29 05:39:13"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 298,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "NOT READY",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5655,13 +5655,13 @@
     "remark": "",
     "dispatch_date": "2027-01-06",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-29 05:39:17"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 299,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5678,13 +5678,13 @@
     "remark": "",
     "dispatch_date": "2026-12-29",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-28 05:49:44"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 300,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "READY",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5701,13 +5701,13 @@
     "remark": "",
     "dispatch_date": "2026-12-29",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-28 11:46:16"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 301,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "NOT READY",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5724,13 +5724,13 @@
     "remark": "",
     "dispatch_date": "2026-01-06",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-29 05:40:23"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 302,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5747,13 +5747,13 @@
     "remark": "",
     "dispatch_date": "2026-12-29",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-29 05:40:30"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 303,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "READY",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -5770,7 +5770,7 @@
     "remark": "",
     "dispatch_date": "2026-12-29",
     "created_at": "2026-12-16 10:32:28",
-    "updated_at": "2026-12-26 08:59:19"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 304,
@@ -6949,7 +6949,7 @@
     "id": 357,
     "order_no": "EM-1090",
     "place_date": "2026-12-16",
-    "status": "DISPATCHED",
+    "status": "BILLED DONE",
     "party_type": "DEALER",
     "manage_by": "AMIT BHAI",
     "client_name": "AMRITLAXMI TILES AND GRANITE",
@@ -6966,7 +6966,7 @@
     "remark": "",
     "dispatch_date": "2026-12-28",
     "created_at": "2026-12-26 08:59:19",
-    "updated_at": "2026-12-28 05:49:43"
+    "updated_at": "2026-12-29 08:35:21"
   },
   {
     "id": 358,
