@@ -4074,7 +4074,7 @@
     "id": 222,
     "order_no": "EM-1072",
     "place_date": "2026-11-21",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "TWINKLE",
     "client_name": "MAHESH SHENDGE",
@@ -4091,13 +4091,13 @@
     "remark": "",
     "dispatch_date": "2026-12-11",
     "created_at": "2026-11-21 04:53:37",
-    "updated_at": "2026-12-07 05:42:22"
+    "updated_at": "2026-12-29 08:14:07"
   },
   {
     "id": 223,
     "order_no": "EM-1072",
     "place_date": "2026-11-21",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "TWINKLE",
     "client_name": "MAHESH SHENDGE",
@@ -4114,13 +4114,13 @@
     "remark": "",
     "dispatch_date": "2026-12-11",
     "created_at": "2026-11-21 04:53:37",
-    "updated_at": "2026-12-14 04:17:27"
+    "updated_at": "2026-12-29 08:14:07"
   },
   {
     "id": 224,
     "order_no": "EM-1072",
     "place_date": "2026-11-21",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "TWINKLE",
     "client_name": "MAHESH SHENDGE",
@@ -4137,7 +4137,7 @@
     "remark": "",
     "dispatch_date": "2026-12-11",
     "created_at": "2026-11-21 04:53:37",
-    "updated_at": "2026-12-07 04:52:39"
+    "updated_at": "2026-12-29 08:14:07"
   },
   {
     "id": 226,
