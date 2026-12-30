@@ -6696,7 +6696,7 @@
     "id": 346,
     "order_no": "EM-1102",
     "place_date": "2026-12-21",
-    "status": "NOT READY",
+    "status": "READY",
     "party_type": "PROJECT",
     "manage_by": "AMIT BHAI",
     "client_name": "S.K TENT &CATERING",
@@ -6713,7 +6713,7 @@
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-24 04:36:53"
+    "updated_at": "2026-12-30 05:32:16"
   },
   {
     "id": 347,
