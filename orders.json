@@ -4603,7 +4603,7 @@
     "id": 252,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4620,13 +4620,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-25 07:43:20"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 253,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4643,13 +4643,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-25 07:43:20"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 254,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4666,13 +4666,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-25 07:43:20"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 255,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4689,13 +4689,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-25 07:43:20"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 256,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4712,13 +4712,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-25 07:43:20"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 257,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4735,13 +4735,13 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-25 07:43:20"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 258,
     "order_no": "EM-1079",
     "place_date": "2026-12-01",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "PROJECT",
     "manage_by": "NIRAV",
     "client_name": "PRAMOD A PATIL",
@@ -4758,7 +4758,7 @@
     "remark": "",
     "dispatch_date": "2026-12-25",
     "created_at": "2026-12-05 08:35:08",
-    "updated_at": "2026-12-30 05:16:03"
+    "updated_at": "2026-12-30 05:16:05"
   },
   {
     "id": 259,
