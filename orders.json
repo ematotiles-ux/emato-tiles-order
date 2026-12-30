@@ -2573,7 +2573,7 @@
     "remark": "",
     "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-12-05 06:32:52"
+    "updated_at": "2026-12-30 11:48:34"
   },
   {
     "id": 147,
@@ -2596,7 +2596,7 @@
     "remark": "",
     "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-12-05 06:32:52"
+    "updated_at": "2026-12-30 11:48:34"
   },
   {
     "id": 149,
@@ -2619,7 +2619,7 @@
     "remark": "",
     "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-12-05 06:32:52"
+    "updated_at": "2026-12-30 11:48:34"
   },
   {
     "id": 150,
@@ -2642,7 +2642,7 @@
     "remark": "",
     "dispatch_date": "2026-12-05",
     "created_at": "2026-10-13 08:24:45",
-    "updated_at": "2026-12-05 06:32:52"
+    "updated_at": "2026-12-30 11:48:34"
   },
   {
     "id": 151,
@@ -2734,7 +2734,7 @@
     "remark": "",
     "dispatch_date": "2026-12-05",
     "created_at": "2026-10-14 11:20:02",
-    "updated_at": "2026-12-05 06:32:52"
+    "updated_at": "2026-12-30 11:48:34"
   },
   {
     "id": 155,
@@ -7036,5 +7036,51 @@
     "dispatch_date": "",
     "created_at": "2026-12-30 10:58:38",
     "updated_at": "2026-12-30 10:58:55"
+  },
+  {
+    "id": 361,
+    "order_no": "EM-1045",
+    "place_date": "2026-10-13",
+    "status": "NOT READY",
+    "party_type": "PROJECT",
+    "manage_by": "POOJA BAREJIYA",
+    "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
+    "city": "KARJAT ,MH",
+    "state": "MAHARASHTRA",
+    "factory_name": "STEED",
+    "size": "ADHESHIVE",
+    "product": "ADHESHIVE",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 800,
+    "box_weight": 20.0,
+    "total_weight": 16000.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-30 11:48:34",
+    "updated_at": "2026-12-30 11:48:34"
+  },
+  {
+    "id": 362,
+    "order_no": "EM-1045",
+    "place_date": "2026-10-13",
+    "status": "NOT READY",
+    "party_type": "PROJECT",
+    "manage_by": "POOJA BAREJIYA",
+    "client_name": "VIBRANT SALON AND SPA SERVICES PVT LTD",
+    "city": "KARJAT ,MH",
+    "state": "MAHARASHTRA",
+    "factory_name": "LYCOS",
+    "size": "SANITARY",
+    "product": "SANITARY",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 30,
+    "box_weight": 20.0,
+    "total_weight": 600.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2026-12-30 11:48:34",
+    "updated_at": "2026-12-30 11:48:34"
   }
 ]
