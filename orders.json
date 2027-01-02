@@ -5224,7 +5224,7 @@
     "id": 280,
     "order_no": "EM-1085",
     "place_date": "2026-12-08",
-    "status": "READY",
+    "status": "DISPATCHED",
     "party_type": "DEALER",
     "manage_by": "MOHIT BHAI",
     "client_name": "INDOTEK CERAMIC",
@@ -5239,9 +5239,9 @@
     "box_weight": 26.5,
     "total_weight": 38690.0,
     "remark": "",
-    "dispatch_date": "",
+    "dispatch_date": "2027-01-02",
     "created_at": "2026-12-08 12:23:35",
-    "updated_at": "2026-12-31 05:48:53"
+    "updated_at": "2027-01-02 05:23:11"
   },
   {
     "id": 281,
