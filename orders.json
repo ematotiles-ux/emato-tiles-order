@@ -6713,7 +6713,7 @@
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-30 05:32:16"
+    "updated_at": "2027-01-02 06:04:56"
   },
   {
     "id": 347,
@@ -6736,7 +6736,7 @@
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-30 05:32:14"
+    "updated_at": "2027-01-02 06:04:56"
   },
   {
     "id": 348,
@@ -6759,7 +6759,7 @@
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-30 05:32:13"
+    "updated_at": "2027-01-02 06:04:56"
   },
   {
     "id": 349,
@@ -6782,7 +6782,7 @@
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-28 04:31:04"
+    "updated_at": "2027-01-02 06:04:56"
   },
   {
     "id": 350,
@@ -6805,7 +6805,7 @@
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-24 04:37:12"
+    "updated_at": "2027-01-02 06:04:56"
   },
   {
     "id": 351,
@@ -6822,13 +6822,13 @@
     "product": "SANITARY",
     "finish_optional": "",
     "grade": "PRM",
-    "box_qty": 81,
-    "box_weight": 26.0,
-    "total_weight": 2106.0,
+    "box_qty": 89,
+    "box_weight": 27.0,
+    "total_weight": 2403.0,
     "remark": "",
     "dispatch_date": "2026-12-31",
     "created_at": "2026-12-21 11:46:19",
-    "updated_at": "2026-12-24 04:37:22"
+    "updated_at": "2027-01-02 06:04:56"
   },
   {
     "id": 352,
@@ -7266,5 +7266,51 @@
     "dispatch_date": "",
     "created_at": "2027-01-02 05:09:51",
     "updated_at": "2027-01-02 05:09:51"
+  },
+  {
+    "id": 371,
+    "order_no": "EM-1102",
+    "place_date": "2026-12-21",
+    "status": "READY",
+    "party_type": "PROJECT",
+    "manage_by": "AMIT BHAI",
+    "client_name": "S.K TENT &CATERING",
+    "city": "BHOPAL , MP",
+    "state": "MADHYA PRADESH",
+    "factory_name": "STEED",
+    "size": "ADHESHIVE",
+    "product": "ADHESHIVE",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 950,
+    "box_weight": 20.0,
+    "total_weight": 19000.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2027-01-02 06:04:56",
+    "updated_at": "2027-01-02 06:04:56"
+  },
+  {
+    "id": 372,
+    "order_no": "EM-1102",
+    "place_date": "2026-12-21",
+    "status": "READY",
+    "party_type": "PROJECT",
+    "manage_by": "AMIT BHAI",
+    "client_name": "S.K TENT &CATERING",
+    "city": "BHOPAL , MP",
+    "state": "MADHYA PRADESH",
+    "factory_name": "SFL",
+    "size": "SFL",
+    "product": "CONCRETE",
+    "finish_optional": "",
+    "grade": "PRM",
+    "box_qty": 50,
+    "box_weight": 18.0,
+    "total_weight": 900.0,
+    "remark": "",
+    "dispatch_date": "",
+    "created_at": "2027-01-02 06:04:56",
+    "updated_at": "2027-01-02 06:04:56"
   }
 ]
